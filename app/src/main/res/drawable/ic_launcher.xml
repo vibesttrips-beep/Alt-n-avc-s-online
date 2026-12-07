@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama simgesi: toprak zemin üstünde altın külçesi ve kanca -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#6EC3EE" android:pathData="M0,0h108v40h-108z" />
+    <path android:fillColor="#9B6332" android:pathData="M0,40h108v68h-108z" />
+    <path android:fillColor="#E8C27A" android:pathData="M0,40h108v5h-108z" />
+    <path android:strokeColor="#2B1A0E" android:strokeWidth="2.5" android:pathData="M54,18L68,62" />
+    <path android:strokeColor="#3A3A40" android:strokeWidth="4" android:pathData="M62,62q4,-6 12,-2M68,62q6,4 2,10" />
+    <path android:fillColor="#F5BE36" android:strokeColor="#7A4F08" android:strokeWidth="2"
+        android:pathData="M58,70 L72,64 L86,68 L90,80 L82,90 L64,92 L54,84 Z" />
+    <path android:fillColor="#FFF6C2" android:pathData="M64,72 L72,69 L74,73 L66,76 Z" />
+    <path android:fillColor="#F2B632" android:pathData="M44,14 h20 a10,8 0 0 0 -20,0z" />
+    <path android:fillColor="#4A2A12" android:pathData="M38,14h32v3h-32z" />
+</vector>
